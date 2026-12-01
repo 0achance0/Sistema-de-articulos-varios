@@ -1,0 +1,33 @@
+/* 1. Cambia la tipografía a todo el documento
+body, p, h1, h2, h3, h4, h5, h6, div, span, li {
+    font-family: 'Times New Roman', Times, serif !important;
+}
+ 2. Centra ABSOLUTAMENTE TODO el texto
+body, p, h1, h2, h3, h4, h5, h6, div, span, li {
+    text-align: center !important;
+}
+ 3. Ajusta los espacios entre párrafos para que se vea más limpio 
+p {
+    margin-bottom: 1.5em !important;
+    line-height: 1.5;
+}*/
+
+/* Quita el centrado general y hazlo solo para la clase "portada" */
+/* Letra para todo el documento */
+body, p, h1, h2, h3 {
+    font-family: 'Times New Roman', Times, serif !important;
+}
+
+/* Centrado SOLO para la portada */
+.portada, .portada p, .portada h1, .portada h2, .portada h3 {
+    text-align: center !important;
+       margin-bottom: 1.5em !important;
+    line-height: 2 !important; /* Esto duplica el espacio entre líneas */
+}
+.portada h3 {
+    margin-bottom: 3em !important; /* Separa el título de tu nombre */
+}
+
+.portada p {
+    margin-bottom: 2em !important; /* Separa cada dato */
+}
